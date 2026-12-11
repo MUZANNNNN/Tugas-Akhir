@@ -1,0 +1,13 @@
+Konfigurasi,Wilayah (Region),Coverage (%),Overlap (%),Jumlah Titik (Centroids),Fitness
+W = (3; 1),inner 1,95.25,17.43,120,2.6832
+,inner 2,95.27,18.77,123,2.6704
+,inner 3,95.2,12.39,46,2.7321
+,Total / Rata-rata,95.24,16.2,289,2.6952
+W = (2; 1),inner 1,95.25,17.43,120,1.7307
+,inner 2,95.27,18.77,123,1.7177
+,inner 3,95.2,12.39,46,1.7801
+,Total / Rata-rata,95.24,16.2,289,1.7428
+W = (1; 1),inner 1,95.25,17.43,120,0.7782
+,inner 2,95.27,18.77,123,0.765
+,inner 3,95.2,12.39,46,0.8281
+,Total / Rata-rata,95.24,16.2,289,0.7904
